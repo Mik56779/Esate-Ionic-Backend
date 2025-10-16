@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "module": "NodeNext", // Use modern Node.js module resolution
+    "moduleResolution": "NodeNext", // Use Node.js's ESM resolution logic
+    "target": "ES2022", // Compile to a modern JS version
+    "esModuleInterop": true, // Helps with CJS/ESM interop
+    "strict": true, // Good practice
+    "skipLibCheck": true, // Skip checking types in node_modules
+    "outDir": "./dist" // Output directory for compiled files (if you build later)
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}
